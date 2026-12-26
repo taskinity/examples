@@ -174,6 +174,11 @@ Feel free to contribute your own examples by creating a pull request. Please fol
 - Add an .env.example file if environment variables are needed
 - Add Docker configurations if external services are required
 
+## Standards & Documentation Index
+
+- [docs/README.md](./docs/README.md) — documentation index (`wellmanifest/docs`).
+- [errors/README.md](./errors/README.md) — consumer error catalog (`wellmanifest/logs`).
+
 <!-- DSL Flow Visualizer -->
 <script type="text/javascript">
 // Add DSL Flow Visualizer script
